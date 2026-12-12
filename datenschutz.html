@@ -49,12 +49,12 @@
 
 <main>
   <h1>Datenschutzerklärung</h1>
-  <p class="stand">HippoTrophy für iOS · Stand: 7. November 2026</p>
+  <p class="stand">HippoTrophy für iOS · Stand: 12. Dezember 2026</p>
 
   <div class="box">
-    <strong>Kurzfassung:</strong> HippoTrophy erhebt, überträgt und speichert keine
-    personenbezogenen Daten auf Servern. Alle Trainingsdaten bleiben ausschließlich
-    auf deinem Gerät.
+    <strong>Kurzfassung:</strong> Der Entwickler von HippoTrophy erhebt und erhält keine
+    personenbezogenen Daten. Alle Trainingsdaten bleiben auf deinem Gerät, außer du
+    exportierst sie oder verbindest einen eigenen Server.
   </div>
 
   <h2>Verantwortlicher</h2>
@@ -67,7 +67,8 @@
   <p>
     In HippoTrophy erfasste Inhalte – Übungen, Trainingspläne, Trainingsprotokolle,
     Gewichte, Wiederholungen, Notizen, Gyms und Geräte, Fotos und Einstellungen –
-    werden ausschließlich lokal in der App-Datenbank auf deinem Gerät gespeichert.
+    werden lokal in der App-Datenbank auf deinem Gerät gespeichert. Auf einen Server
+    kommen sie nur, wenn du selbst einen verbindest (siehe „Sync auf den eigenen Server“).
     Der Entwickler hat auf diese Daten keinen Zugriff.
   </p>
 
@@ -78,8 +79,8 @@
     eine Bild, das du auswählst, und keinen Zugriff auf deine übrige Mediathek.
     Das Foto wird verkleinert und ohne seine Metadaten gespeichert; der Aufnahmeort
     und andere eingebettete Angaben werden dabei entfernt. Es bleibt in der
-    App-Datenbank auf deinem Gerät und kommt nur dann in ein Backup, wenn du das beim
-    Exportieren so wählst.
+    App-Datenbank auf deinem Gerät. In ein exportiertes Backup kommt es nur, wenn du das
+    beim Exportieren so wählst; ein Backup auf deinem eigenen Server enthält die Fotos immer.
   </p>
 
   <h2>Mitteilungen und Sperrbildschirm</h2>
@@ -98,6 +99,22 @@
     <li>Die App überträgt von sich aus keine Daten an den Entwickler oder an Dritte.</li>
     <li>Es werden keine Standort-, Kontakt- oder Gesundheitsdaten ausgelesen.</li>
   </ul>
+
+  <h2>Sync auf den eigenen Server</h2>
+  <p>
+    Unter Settings → Sync kannst du einen eigenen WebDAV-Server verbinden, zum Beispiel
+    eine Nextcloud. Das ist freiwillig und anfangs ausgeschaltet. Ist ein Server
+    verbunden, legt die App dort nach einem Training und nach Änderungen ein Backup mit
+    deinen Übungen, Trainings, Vorlagen, Gyms, Geräten, Notizen und Fotos ab, dazu eine
+    Kopie für jeden der letzten 14 Tage, an denen sich etwas geändert hat. Außerdem liest sie aus ihrem Ordner auf diesem Server.
+  </p>
+  <p>
+    Die Verbindung läuft immer verschlüsselt über HTTPS und nur zu der Adresse, die du
+    eingibst. Dein Passwort liegt im Schlüsselbund des iPhones. Schaltest du Sync aus,
+    löscht die App die Zugangsdaten; die Dateien auf dem Server bleiben, bis du sie dort
+    löschst. Der Entwickler betreibt keinen Server und hat auf deinen keinen Zugriff.
+    Nutzt du den Server eines Anbieters, gelten dessen Datenschutzbestimmungen.
+  </p>
 
   <h2>Import und Export</h2>
   <p>
@@ -144,5 +161,5 @@
     erforderlich machen. Es gilt jeweils die hier veröffentlichte Fassung.
   </p>
 
-  <footer>HippoTrophy · Version 1.0.0</footer>
+  <footer>HippoTrophy · Version 1.1.0</footer>
 </main>
